@@ -15,6 +15,7 @@
         "se7enxweb/ezprestapi": "~1.2.6"
     },
     "extra": {
+        "exponential": { "status": "deprecated", "replaced-by": "se7enxweb/ezprestapi" },
         "exponential-extension-name": "ezprestapiprovider",
         "ezpublish-legacy-extension-name": "ezprestapiprovider"
     }

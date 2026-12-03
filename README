@@ -14,3 +14,5 @@ Since 6.0.4 this extension is a compatibility shim and adds nothing of its own:
 The v1 URLs (/api/ezp/v1/content/node/<id>/list/offset/0/limit/20?ResponseGroups=Fields and the rest)
 answer with the same bodies as before. Migrate by activating ezprestapi and removing
 ActiveExtensions[]=ezprestapiprovider, then clear the INI cache and regenerate the extension autoloads.
+
+**Official status:** Officially Deprecated for Exponential 6 (replaced by se7enxweb/ezprestapi).
